@@ -1,1 +1,1 @@
-https://app.moqups.com/JxCacETCMM/view
+Link to the prototype: https://app.moqups.com/JxCacETCMM/view
