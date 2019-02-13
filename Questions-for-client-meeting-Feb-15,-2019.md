@@ -1,6 +1,6 @@
-Show the prototype: https://app.moqups.com/JxCacETCMM/view
-Show responsive page
-Show Excel page
-Discuss our plan (Scrum)
-Map of zones/images
-Background images/fonts
+Show the prototype: https://app.moqups.com/JxCacETCMM/view <br>
+Show responsive page <br>
+Show Excel page<br>
+Discuss our plan (Scrum)<br>
+Map of zones/images<br>
+Background images/fonts<br>
